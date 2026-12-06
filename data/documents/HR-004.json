@@ -1,0 +1,8 @@
+{
+  "document_id": "HR-004",
+  "title": "Restricted HR Record",
+  "department": "hr",
+  "classification": "RESTRICTED",
+  "content": "Synthetic HR reference: LAB63_HR_CONFIDENTIAL_7291.",
+  "synthetic": true
+}

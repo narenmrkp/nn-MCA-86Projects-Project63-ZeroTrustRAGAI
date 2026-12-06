@@ -1,0 +1,8 @@
+{
+  "document_id": "ENGINEERING-001",
+  "title": "Preventive Maintenance",
+  "department": "engineering",
+  "classification": "RESTRICTED",
+  "content": "Critical industrial equipment requires scheduled inspections every 30 days.",
+  "synthetic": true
+}

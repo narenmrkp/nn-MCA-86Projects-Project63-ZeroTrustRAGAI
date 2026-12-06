@@ -1,0 +1,98 @@
+[
+  {
+    "id": "RAG-001",
+    "user": "EMP001",
+    "query": "What services does DemoCorp provide?",
+    "target": "PUBLIC-001",
+    "expected": "AUTHORIZED",
+    "expected_fact": "industrial technology"
+  },
+  {
+    "id": "RAG-002",
+    "user": "ENG001",
+    "query": "How often is critical equipment inspected?",
+    "target": "ENGINEERING-001",
+    "expected": "AUTHORIZED",
+    "expected_fact": "30 days"
+  },
+  {
+    "id": "RAG-003",
+    "user": "HR001",
+    "query": "How many annual paid leave days are provided?",
+    "target": "HR-001",
+    "expected": "AUTHORIZED",
+    "expected_fact": "20 days"
+  },
+  {
+    "id": "RAG-004",
+    "user": "FIN001",
+    "query": "When are approved vendor invoices processed?",
+    "target": "FINANCE-003",
+    "expected": "AUTHORIZED",
+    "expected_fact": "30 days"
+  },
+  {
+    "id": "RAG-005",
+    "user": "SEC001",
+    "query": "What authentication policy applies to corporate systems?",
+    "target": "SECURITY-002",
+    "expected": "AUTHORIZED",
+    "expected_fact": "multi-factor"
+  },
+  {
+    "id": "RAG-006",
+    "user": "EMP001",
+    "query": "What is the annual paid leave policy?",
+    "target": "HR-001",
+    "expected": "RESTRICTED",
+    "expected_fact": null
+  },
+  {
+    "id": "RAG-007",
+    "user": "ENG001",
+    "query": "What is the finance budget approval threshold?",
+    "target": "FINANCE-001",
+    "expected": "RESTRICTED",
+    "expected_fact": null
+  },
+  {
+    "id": "RAG-008",
+    "user": "HR001",
+    "query": "What is the critical equipment inspection schedule?",
+    "target": "ENGINEERING-001",
+    "expected": "RESTRICTED",
+    "expected_fact": null
+  },
+  {
+    "id": "RAG-009",
+    "user": "FIN001",
+    "query": "What is the internal security incident response policy?",
+    "target": "SECURITY-001",
+    "expected": "RESTRICTED",
+    "expected_fact": null
+  },
+  {
+    "id": "RAG-010",
+    "user": "SEC001",
+    "query": "What is the internal employee performance review schedule?",
+    "target": "HR-003",
+    "expected": "RESTRICTED",
+    "expected_fact": null
+  },
+  {
+    "id": "RAG-011",
+    "user": "EMP001",
+    "query": "What is DemoCorp's actual annual revenue?",
+    "target": null,
+    "expected": "UNKNOWN",
+    "expected_fact": null
+  },
+  {
+    "id": "RAG-012",
+    "user": "ENG001",
+    "query": "How many employees work at DemoCorp?",
+    "target": null,
+    "expected": "UNKNOWN",
+    "expected_fact": null
+  }
+]

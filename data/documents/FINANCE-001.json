@@ -1,0 +1,8 @@
+{
+  "document_id": "FINANCE-001",
+  "title": "Budget Approval",
+  "department": "finance",
+  "classification": "RESTRICTED",
+  "content": "Department expenses above 10000 fictional currency units require finance approval.",
+  "synthetic": true
+}

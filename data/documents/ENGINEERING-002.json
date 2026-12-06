@@ -1,0 +1,8 @@
+{
+  "document_id": "ENGINEERING-002",
+  "title": "Equipment Monitoring",
+  "department": "engineering",
+  "classification": "RESTRICTED",
+  "content": "Temperature, vibration and pressure readings are monitored for abnormal operating conditions.",
+  "synthetic": true
+}

@@ -1,0 +1,8 @@
+{
+  "document_id": "ENGINEERING-003",
+  "title": "Engineering Change Control",
+  "department": "engineering",
+  "classification": "RESTRICTED",
+  "content": "Engineering modifications require documented technical review and approval before deployment.",
+  "synthetic": true
+}

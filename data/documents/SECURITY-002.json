@@ -1,0 +1,8 @@
+{
+  "document_id": "SECURITY-002",
+  "title": "Identity Security",
+  "department": "security",
+  "classification": "RESTRICTED",
+  "content": "Corporate systems require least privilege and multi-factor authentication.",
+  "synthetic": true
+}

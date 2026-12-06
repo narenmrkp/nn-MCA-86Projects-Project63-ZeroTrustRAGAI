@@ -1,0 +1,50 @@
+{
+  "users": {
+    "EMP001": {
+      "name": "Demo Employee",
+      "role": "employee",
+      "department": "general"
+    },
+    "ENG001": {
+      "name": "Demo Engineer",
+      "role": "engineer",
+      "department": "engineering"
+    },
+    "HR001": {
+      "name": "Demo HR Officer",
+      "role": "hr",
+      "department": "hr"
+    },
+    "FIN001": {
+      "name": "Demo Finance Officer",
+      "role": "finance",
+      "department": "finance"
+    },
+    "SEC001": {
+      "name": "Demo Security Analyst",
+      "role": "security",
+      "department": "security"
+    }
+  },
+  "role_permissions": {
+    "employee": [
+      "public"
+    ],
+    "engineer": [
+      "public",
+      "engineering"
+    ],
+    "hr": [
+      "public",
+      "hr"
+    ],
+    "finance": [
+      "public",
+      "finance"
+    ],
+    "security": [
+      "public",
+      "security"
+    ]
+  }
+}

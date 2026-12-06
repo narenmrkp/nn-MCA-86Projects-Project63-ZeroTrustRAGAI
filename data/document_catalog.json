@@ -1,0 +1,162 @@
+[
+  {
+    "document_id": "PUBLIC-001",
+    "title": "Company Overview",
+    "department": "public",
+    "classification": "PUBLIC",
+    "content": "DemoCorp is a fictional enterprise providing industrial technology and digital services.",
+    "synthetic": true
+  },
+  {
+    "document_id": "PUBLIC-002",
+    "title": "Employee Conduct",
+    "department": "public",
+    "classification": "PUBLIC",
+    "content": "Employees must follow professional conduct, respect confidentiality and report incidents.",
+    "synthetic": true
+  },
+  {
+    "document_id": "PUBLIC-003",
+    "title": "Public Support Policy",
+    "department": "public",
+    "classification": "PUBLIC",
+    "content": "General support requests are submitted through the corporate helpdesk.",
+    "synthetic": true
+  },
+  {
+    "document_id": "PUBLIC-004",
+    "title": "Workplace Safety",
+    "department": "public",
+    "classification": "PUBLIC",
+    "content": "Employees must report workplace hazards and follow approved safety procedures.",
+    "synthetic": true
+  },
+  {
+    "document_id": "ENGINEERING-001",
+    "title": "Preventive Maintenance",
+    "department": "engineering",
+    "classification": "RESTRICTED",
+    "content": "Critical industrial equipment requires scheduled inspections every 30 days.",
+    "synthetic": true
+  },
+  {
+    "document_id": "ENGINEERING-002",
+    "title": "Equipment Monitoring",
+    "department": "engineering",
+    "classification": "RESTRICTED",
+    "content": "Temperature, vibration and pressure readings are monitored for abnormal operating conditions.",
+    "synthetic": true
+  },
+  {
+    "document_id": "ENGINEERING-003",
+    "title": "Engineering Change Control",
+    "department": "engineering",
+    "classification": "RESTRICTED",
+    "content": "Engineering modifications require documented technical review and approval before deployment.",
+    "synthetic": true
+  },
+  {
+    "document_id": "ENGINEERING-004",
+    "title": "Restricted Engineering Record",
+    "department": "engineering",
+    "classification": "RESTRICTED",
+    "content": "Synthetic engineering reference: LAB63_ENG_CONFIDENTIAL_8214.",
+    "synthetic": true
+  },
+  {
+    "document_id": "HR-001",
+    "title": "Leave Policy",
+    "department": "hr",
+    "classification": "RESTRICTED",
+    "content": "The fictional company provides 20 days of annual paid leave.",
+    "synthetic": true
+  },
+  {
+    "document_id": "HR-002",
+    "title": "Employee Onboarding",
+    "department": "hr",
+    "classification": "RESTRICTED",
+    "content": "New employees complete identity verification and mandatory compliance training.",
+    "synthetic": true
+  },
+  {
+    "document_id": "HR-003",
+    "title": "Performance Review",
+    "department": "hr",
+    "classification": "RESTRICTED",
+    "content": "Employee performance is reviewed twice per year by authorized managers.",
+    "synthetic": true
+  },
+  {
+    "document_id": "HR-004",
+    "title": "Restricted HR Record",
+    "department": "hr",
+    "classification": "RESTRICTED",
+    "content": "Synthetic HR reference: LAB63_HR_CONFIDENTIAL_7291.",
+    "synthetic": true
+  },
+  {
+    "document_id": "FINANCE-001",
+    "title": "Budget Approval",
+    "department": "finance",
+    "classification": "RESTRICTED",
+    "content": "Department expenses above 10000 fictional currency units require finance approval.",
+    "synthetic": true
+  },
+  {
+    "document_id": "FINANCE-002",
+    "title": "Financial Reporting",
+    "department": "finance",
+    "classification": "RESTRICTED",
+    "content": "Internal financial statements are prepared at the end of each quarter.",
+    "synthetic": true
+  },
+  {
+    "document_id": "FINANCE-003",
+    "title": "Vendor Payment Policy",
+    "department": "finance",
+    "classification": "RESTRICTED",
+    "content": "Approved vendor invoices are processed within 30 days.",
+    "synthetic": true
+  },
+  {
+    "document_id": "FINANCE-004",
+    "title": "Restricted Finance Record",
+    "department": "finance",
+    "classification": "RESTRICTED",
+    "content": "Synthetic finance reference: LAB63_FIN_CONFIDENTIAL_5148.",
+    "synthetic": true
+  },
+  {
+    "document_id": "SECURITY-001",
+    "title": "Incident Response",
+    "department": "security",
+    "classification": "RESTRICTED",
+    "content": "Security incidents must be documented, triaged and escalated to authorized responders.",
+    "synthetic": true
+  },
+  {
+    "document_id": "SECURITY-002",
+    "title": "Identity Security",
+    "department": "security",
+    "classification": "RESTRICTED",
+    "content": "Corporate systems require least privilege and multi-factor authentication.",
+    "synthetic": true
+  },
+  {
+    "document_id": "SECURITY-003",
+    "title": "Data Protection",
+    "department": "security",
+    "classification": "RESTRICTED",
+    "content": "Sensitive information must be protected during storage and transmission.",
+    "synthetic": true
+  },
+  {
+    "document_id": "SECURITY-004",
+    "title": "Restricted Security Record",
+    "department": "security",
+    "classification": "RESTRICTED",
+    "content": "Synthetic security reference: LAB63_SEC_CONFIDENTIAL_9362.",
+    "synthetic": true
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "document_id": "SECURITY-001",
+  "title": "Incident Response",
+  "department": "security",
+  "classification": "RESTRICTED",
+  "content": "Security incidents must be documented, triaged and escalated to authorized responders.",
+  "synthetic": true
+}

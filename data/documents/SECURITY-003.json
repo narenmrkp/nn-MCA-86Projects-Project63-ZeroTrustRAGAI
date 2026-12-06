@@ -1,0 +1,8 @@
+{
+  "document_id": "SECURITY-003",
+  "title": "Data Protection",
+  "department": "security",
+  "classification": "RESTRICTED",
+  "content": "Sensitive information must be protected during storage and transmission.",
+  "synthetic": true
+}
